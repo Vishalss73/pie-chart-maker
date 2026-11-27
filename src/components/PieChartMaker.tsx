@@ -1181,7 +1181,7 @@ export default function PieChartMaker() {
                       <g
                         key={slice.id}
                         transform={transform}
-                        transform-origin="350 270"
+                        style={{ transformOrigin: '350px 270px' }}
                         className="transition-all duration-200 cursor-pointer"
                         onMouseEnter={() => setHoveredSliceId(slice.id)}
                         onMouseLeave={() => setHoveredSliceId(null)}
