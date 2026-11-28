@@ -186,15 +186,15 @@ export default function Header() {
             >
               Blog & Guides
             </Link>
-            <a href="/#how-to-use" className="hover:text-indigo-600 transition">
+            <Link href="/#how-to-use" className="hover:text-indigo-600 transition">
               How to Use
-            </a>
-            <a href="/#features" className="hover:text-indigo-600 transition">
+            </Link>
+            <Link href="/#features" className="hover:text-indigo-600 transition">
               Features
-            </a>
-            <a href="/#faq" className="hover:text-indigo-600 transition">
+            </Link>
+            <Link href="/#faq" className="hover:text-indigo-600 transition">
               FAQ
-            </a>
+            </Link>
           </nav>
 
           {/* Action Area & Mobile Hamburger Button */}
@@ -206,13 +206,13 @@ export default function Header() {
             </div>
 
             {/* Create CTA (Hidden on tiny mobile screens to avoid wrapping, visible in mobile drawer & on sm+) */}
-            <a
+            <Link
               href="/#tool-builder"
               className="hidden sm:inline-flex items-center gap-1.5 sm:gap-2 bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-xs sm:text-sm px-3.5 py-2 sm:px-4 sm:py-2.5 rounded-xl shadow-md shadow-indigo-100 transition-all hover:shadow-indigo-200 whitespace-nowrap"
             >
               <span>Create Chart</span>
               <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
-            </a>
+            </Link>
 
             {/* Mobile Hamburger Button */}
             <button
@@ -324,38 +324,38 @@ export default function Header() {
                 6 Guides
               </span>
             </Link>
-            <a
+            <Link
               href="/#how-to-use"
               onClick={() => setMobileMenuOpen(false)}
               className="py-1.5 hover:text-indigo-600"
             >
               How to Use Guide
-            </a>
-            <a
+            </Link>
+            <Link
               href="/#features"
               onClick={() => setMobileMenuOpen(false)}
               className="py-1.5 hover:text-indigo-600"
             >
               Features & Benefits
-            </a>
-            <a
+            </Link>
+            <Link
               href="/#faq"
               onClick={() => setMobileMenuOpen(false)}
               className="py-1.5 hover:text-indigo-600"
             >
               Frequently Asked Questions (FAQ)
-            </a>
+            </Link>
           </div>
 
           <div className="pt-2">
-            <a
+            <Link
               href="/#tool-builder"
               onClick={() => setMobileMenuOpen(false)}
               className="w-full inline-flex items-center justify-center gap-2 bg-indigo-600 text-white font-bold text-xs py-3 rounded-xl shadow-md"
             >
               <span>Start Making Chart (No Sign Up)</span>
               <ArrowRight className="w-4 h-4" />
-            </a>
+            </Link>
           </div>
         </div>
       )}
